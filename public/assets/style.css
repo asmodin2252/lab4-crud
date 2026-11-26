@@ -1,0 +1,28 @@
+body { font-family: Arial, sans-serif; margin: 0; color: #222; background: #fafafa; }
+nav { background: #2d2a4a; padding: 8px 16px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+nav a { color: #d8d4f2; text-decoration: none; padding: 4px 6px; border-radius: 4px; font-size: 14px; }
+nav a.active, nav a:hover { background: #4b4780; color: #fff; }
+main { max-width: 1100px; margin: 0 auto; padding: 16px 20px 40px; }
+footer { text-align: center; color: #888; font-size: 12px; padding: 16px; }
+h1 { font-size: 24px; }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+th, td { border: 1px solid #ddd; padding: 6px 10px; text-align: left; font-size: 14px; }
+th { background: #ece9fb; }
+.alert { padding: 10px 14px; border-radius: 4px; margin: 10px 0; }
+.alert.ok { background: #e3f6e7; border: 1px solid #8cc99a; }
+.alert.err { background: #fde7e7; border: 1px solid #e29a9a; }
+.toolbar { display: flex; gap: 10px; align-items: center; margin: 12px 0; flex-wrap: wrap; }
+.btn, button { background: #5b54c7; color: #fff; border: 0; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 14px; text-decoration: none; }
+.btn.danger, button.danger { background: #c0392b; }
+.btn.light { background: #8d89c9; }
+form.inline { display: inline; }
+.field { margin: 12px 0; }
+.field label { display: block; font-weight: bold; margin-bottom: 4px; }
+.field input, .field select { padding: 6px 8px; width: 360px; max-width: 100%; box-sizing: border-box; }
+.field .error { color: #b02a2a; font-size: 13px; margin-top: 3px; }
+.pager { margin-top: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+.pager a, .pager span { padding: 4px 9px; border: 1px solid #bbb; border-radius: 4px; text-decoration: none; color: #333; background: #fff; font-size: 14px; }
+.pager span.cur { background: #5b54c7; color: #fff; border-color: #5b54c7; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.card { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 14px; text-decoration: none; color: #222; }
+.card b { font-size: 26px; display: block; color: #5b54c7; }
